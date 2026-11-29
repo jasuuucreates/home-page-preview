@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; frame-src https://player.vimeo.com https://www.youtube-nocookie.com; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'none'; worker-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex, nosnippet">
+<meta name="googlebot" content="noindex, nofollow, noarchive">
+<title>Design preview · Jeanne Omlor home page</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="A private design preview of a home page, prepared by Clivur. Not the official site.">
+<script src="js/boot.js"></script>
+<link rel="preload" as="image" href="img/hero-armchair-2400.jpg" media="(min-width: 900px)">
+<link rel="preload" as="image" href="img/hero-armchair-m.jpg" media="(max-width: 899px)">
+<link rel="stylesheet" href="js/lenis-1.3.27.css">
+<style>
+  
+  @font-face { font-family: "Hanken Grotesk"; src: url("fonts/hanken-grotesk-latin.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Newsreader"; src: url("fonts/newsreader-latin.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+  :root {
+    
+    --ink: #0e0d11;
+    --ink-2: #1a191f;
+    --on-ink: #f5f5f7;
+    --on-ink-2: #c6c7ce;
+    --on-ink-line: rgba(255, 255, 255, 0.14);
+    --paper: #ffffff;
+    --band: #eef2f5;
+    --text: #17181c;
+    --text-2: #41444d;
+    --text-3: #4a4d56;
+    --line: #d6dbe2;
+    --navy: #1f1f31;          
+    --navy-hover: #2c2c45;
+    --navy-press: #15151f;
+    --cyan: #4dd2e1;          
+    --cyan-hover: #3cc6d6;
+    --cyan-press: #2db5c5;
+    --cyan-ink: #0b7a86;      
+    --off-white: #f5f2ec;     
+    --gold: #c8a250;          
+
+    
+    --sans: "Hanken Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --t-body: 1.25rem;                                        
+    --t-small: 1.0625rem;                                     
+    --t-lead: clamp(1.3125rem, 1.15rem + 0.5vw, 1.5rem);      
+    --t-h1: clamp(3rem, 1.55rem + 4.4vw, 6rem);               
+    --t-h2: clamp(2.5rem, 1.55rem + 3vw, 4.5rem);             
+    --t-h3: clamp(1.75rem, 1.45rem + 0.9vw, 2.25rem);         
+    --t-quote: clamp(2.5rem, 1.5rem + 3.2vw, 4.75rem);
+    --t-figure: clamp(3.25rem, 2rem + 3.6vw, 5.5rem);
+
+    
+    --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px; --s7: 96px; --s8: 128px;
+    --section: clamp(88px, 10vw, 152px);
+    --gutter: clamp(20px, 4vw, 56px);
+    --gap: clamp(16px, 2.2vw, 32px);
+    --max: 1280px;
+    --head-h: 80px;
+
+    
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+    --ease: cubic-bezier(0.2, 0, 0, 1);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--head-h) + 16px); }
+  body { margin: 0; background: var(--paper); color: var(--text); font-family: var(--sans); font-size: var(--t-body); line-height: 1.6; font-weight: 400; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; font-feature-settings: "kern" 1; }
+  img, video { display: block; max-width: 100%; height: auto; }
+  a { color: inherit; }
+  p { margin: 0 0 1em; text-wrap: pretty; }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--text); outline-offset: 4px; border-radius: 4px; }
+  .dark :focus-visible { outline-color: #fff; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
+  .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); }
+  .skip { position: absolute; left: -9999px; top: 0; background: var(--text); color: #fff; padding: 14px 18px; z-index: 200; }
+  .skip:focus { left: 12px; top: 12px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  
+  h1, h2, h3 { font-family: var(--sans); font-weight: 700; margin: 0; text-wrap: balance; }
+  h1 { font-size: var(--t-h1); line-height: 0.98; letter-spacing: -0.042em; }
+  h2 { font-size: var(--t-h2); line-height: 1; letter-spacing: -0.038em; }
+  h3 { font-size: var(--t-h3); line-height: 1.08; letter-spacing: -0.022em; }
+  .kicker { font-weight: 700; font-size: 1rem; line-height: 1.3; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-2); margin: 0 0 var(--s3); }
+  .lead { font-size: var(--t-lead); line-height: 1.5; color: var(--text-2); }
+  .fine { font-size: var(--t-small); color: var(--text-3); line-height: 1.55; }
+  .num { font-variant-numeric: tabular-nums lining-nums; }
+  
+  .said { font-family: var(--serif); font-optical-sizing: auto; font-weight: 450; letter-spacing: -0.012em; font-variant-numeric: lining-nums; }
+  .hang { text-indent: max(-0.42em, calc(12px - var(--gutter))); } 
+
+  
+  .btn { --h: 64px; --chip: 44px; position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 16px; min-height: var(--h); padding: 0 calc((var(--h) - var(--chip)) / 2) 0 30px; border: 0; border-radius: 999px; font-family: var(--sans); font-weight: 700; font-size: 1.1875rem; line-height: 1.1; letter-spacing: -0.005em; text-decoration: none; cursor: pointer; touch-action: manipulation; transition: background-color 220ms var(--ease), color 220ms var(--ease), box-shadow 220ms var(--ease), transform 180ms var(--ease-out); }
+  .btn:active { transform: translateY(1px) scale(0.985); transition-duration: 90ms; }
+  
+  .btn-primary { background: var(--navy); color: var(--off-white); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08) inset, 0 14px 30px -16px rgba(14, 13, 17, 0.6); }
+  .btn-primary:hover { background: var(--navy-hover); }
+  .btn-primary:active { background: var(--navy-press); }
+  .dark .btn-primary, .sticky .btn-primary { background: var(--cyan); color: var(--navy); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset, 0 12px 28px -14px rgba(0, 0, 0, 0.6); }
+  .dark .btn-primary:hover, .sticky .btn-primary:hover { background: var(--cyan-hover); }
+  .dark .btn-primary:active, .sticky .btn-primary:active { background: var(--cyan-press); }
+  .btn-secondary { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
+  .btn-secondary:hover { background: rgba(23, 24, 28, 0.06); }
+  .dark .btn-secondary:hover { background: rgba(255, 255, 255, 0.09); }
+  .btn-secondary.no-chip, .btn-primary.no-chip { padding: 0 30px; }
+  .btn-chip { position: relative; display: grid; place-items: center; width: var(--chip); height: var(--chip); flex: none; border-radius: 50%; overflow: hidden; background: var(--cyan); color: var(--navy); transition: transform 420ms var(--ease-out); }
+  .dark .btn-primary .btn-chip { background: var(--navy); color: var(--cyan); }
+  .btn-secondary .btn-chip { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
+  .btn-chip svg { grid-area: 1 / 1; width: 20px; height: 20px; transition: transform 520ms var(--ease-out); }
+  .btn-chip svg + svg { transform: translateX(-160%); }
+  .btn:hover .btn-chip svg:first-child, .btn:focus-visible .btn-chip svg:first-child { transform: translateX(160%); }
+  .btn:hover .btn-chip svg + svg, .btn:focus-visible .btn-chip svg + svg { transform: none; }
+  .btn-chip.is-play svg { width: 16px; height: 16px; margin-left: 2px; }
+  .btn:hover .btn-chip.is-play { transform: scale(1.08); }
+  .btn-sm { --h: 56px; --chip: 40px; font-size: 1.0625rem; padding-left: 22px; gap: 12px; }
+  .btn-lg { --h: 72px; --chip: 52px; font-size: 1.3125rem; padding-left: 36px; }
+  .btn-gold { color: var(--on-ink); box-shadow: inset 0 0 0 1.5px var(--gold); }
+  .btn-gold .btn-chip { box-shadow: inset 0 0 0 1.5px var(--gold); color: var(--gold); }
+  .btn-gold:hover { background: rgba(200, 162, 80, 0.12); }
+  .link-arrow { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; font-weight: 700; font-size: var(--t-small); color: var(--navy); text-decoration: none; }
+  .link-arrow svg { width: 18px; height: 18px; transition: transform 420ms var(--ease-out); }
+  .link-arrow:hover svg { transform: translateX(4px); }
+  .link-arrow:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+
+  
+  .preview { background: #e4e7ed; color: var(--text); font-size: 1rem; line-height: 1.45; text-align: center; padding: 10px var(--gutter); }
+
+  
+  .site-head { position: sticky; top: 0; z-index: 50; background: rgba(14, 13, 17, 0.97); color: var(--on-ink); border-bottom: 1px solid var(--on-ink-line); }
+  .site-head .wrap { display: flex; align-items: center; gap: var(--s4); min-height: var(--head-h); }
+  .mark { display: inline-flex; align-items: center; gap: 12px; min-height: 56px; text-decoration: none; font-weight: 700; font-size: 1.1875rem; letter-spacing: 0.2em; text-transform: uppercase; line-height: 1; white-space: nowrap; }
+  .mark svg { width: 30px; height: 24px; flex: none; }
+  .mark svg path { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .nav { display: flex; gap: 4px; margin-left: auto; }
+  .nav a { position: relative; display: inline-flex; align-items: center; min-height: 56px; padding: 0 14px; text-decoration: none; font-weight: 600; font-size: 1.0625rem; color: var(--on-ink-2); transition: color 200ms var(--ease); }
+  .nav a::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 14px; height: 1.5px; background: currentColor; transform: scaleX(0); transform-origin: 0 50%; transition: transform 460ms var(--ease-out); }
+  .nav a:hover { color: var(--on-ink); }
+  .nav a:hover::after { transform: scaleX(1); }
+  @media (max-width: 1020px) { .nav { display: none; } .site-head .btn { margin-left: auto; } }
+  @media (max-width: 520px) {
+    :root { --head-h: 72px; }
+    .mark { font-size: 1rem; letter-spacing: 0.14em; gap: 9px; }
+    .mark svg { width: 24px; height: 19px; }
+    .site-head .btn { padding: 0 20px; font-size: 1rem; white-space: nowrap; }
+    .site-head .btn .long, .site-head .btn .btn-chip { display: none; }
+  }
+
+  
+  .hero { position: relative; background: var(--ink); color: var(--on-ink); overflow: hidden; isolation: isolate; }
+  .hero-inner { min-height: clamp(660px, calc(100svh - 124px), 900px); display: flex; align-items: center; padding-top: clamp(48px, 6vh, 80px); padding-bottom: clamp(56px, 8vh, 96px); }
+  .hero-copy { max-width: 690px; }
+  .hero .kicker { color: var(--on-ink-2); }
+  .hero h1 { margin-bottom: var(--s4); }
+  .hero .lead { color: var(--on-ink-2); max-width: 27em; margin-bottom: var(--s5); }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  
+  .proof { display: flex; align-items: center; gap: 14px; margin: var(--s4) 0 0; font-size: var(--t-small); line-height: 1.3; color: var(--text-2); }
+  .proof b { font-weight: 700; color: var(--text); font-variant-numeric: lining-nums; }
+  .dark .proof { color: var(--on-ink-2); }
+  .dark .proof b { color: var(--on-ink); }
+  .faces { display: flex; flex: none; }
+  .faces img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--paper); }
+  .dark .faces img { box-shadow: 0 0 0 2px var(--ink); }
+  .final .faces img { box-shadow: 0 0 0 2px var(--band); }
+  .faces img + img { margin-left: -10px; }
+  .hero-media { position: absolute; right: 0; bottom: 0; height: 92%; aspect-ratio: 3 / 2; z-index: -1; margin: 0; }
+  .hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 30%), linear-gradient(180deg, transparent 0, #000 12%);
+    -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent 0, #000 30%), linear-gradient(180deg, transparent 0, #000 12%); mask-composite: intersect; transform-origin: 70% 60%; }
+  @media (max-width: 899px) {
+    .hero-inner { min-height: 0; display: block; padding-top: 32px; padding-bottom: 0; }
+    .hero h1 { margin-bottom: 20px; }
+    .hero .lead { margin-bottom: 28px; }
+    .hero-actions .btn { flex: 1 1 260px; }
+    .hero-media { position: relative; height: auto; aspect-ratio: 4 / 5; margin: 8px calc(var(--gutter) * -1) 0; z-index: 0; }
+    .hero-media img { -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 9%); mask-image: linear-gradient(180deg, transparent 0, #000 9%); -webkit-mask-composite: initial; mask-composite: initial; }
+  }
+  @media (max-width: 440px) {
+    .hero-actions .btn, .final .btn, .programs-cta .btn, .advisory .btn { padding: 0 22px; font-size: 1.125rem; }
+    .hero-actions .btn .btn-chip, .final .btn .btn-chip, .programs-cta .btn .btn-chip, .advisory .btn .btn-chip { display: none; }
+  }
+
+  
+  .stats { border-bottom: 1px solid var(--line); }
+  .stat-row { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .stat-row li { display: flex; flex-direction: column; gap: 10px; padding: 36px var(--s3); border-left: 1px solid var(--line); }
+  .stat-row li:first-child { border-left: 0; padding-left: 0; }
+  .stat-row b { font-weight: 700; font-size: clamp(2.75rem, 1.9rem + 2vw, 4rem); line-height: 0.9; letter-spacing: -0.05em; font-variant-numeric: lining-nums; }
+  .stat-row span { font-size: var(--t-small); line-height: 1.35; color: var(--text-2); max-width: 15em; text-wrap: balance; }
+  @media (max-width: 760px) {
+    .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stat-row li { padding: 24px 0 24px 20px; }
+    .stat-row li:nth-child(odd) { border-left: 0; padding-left: 0; }
+    .stat-row li:nth-child(n+3) { border-top: 1px solid var(--line); }
+  }
+
+  
+  .section { padding: var(--section) 0; }
+  .band { background: var(--band); }
+  .head { grid-column: 1 / span 8; margin-bottom: clamp(48px, 5.5vw, 80px); }
+  @media (max-width: 899px) { .head { grid-column: 1 / -1; } }
+  .head .lead { margin: var(--s3) 0 0; max-width: 32em; }
+  
+  .head-split { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); align-items: end; margin-bottom: var(--s6); }
+  .head-split > div { grid-column: 1 / span 8; }
+  .head-split .lead { grid-column: 9 / span 4; margin: 0; max-width: none; }
+  @media (max-width: 899px) { .head-split > div, .head-split .lead { grid-column: 1 / -1; } .head-split .lead { margin-top: var(--s3); } }
+  .rule { border: 0; border-top: 2px solid var(--text); margin: 0; }
+
+  
+  .story-quote { grid-column: 1 / span 7; margin: 0; }
+  .story-quote h2 { font-size: var(--t-quote); line-height: 1.02; letter-spacing: -0.022em; font-weight: 480; margin-bottom: var(--s5); }
+  .story-quote blockquote { margin: 0; }
+  .story-quote .q { font-size: clamp(1.5rem, 1.25rem + 0.7vw, 2rem); line-height: 1.36; max-width: 24em; margin-bottom: 0.7em; font-weight: 420; }
+  .story-quote figcaption { font-size: var(--t-small); color: var(--text-3); margin-top: var(--s4); }
+  .story-film { grid-column: 9 / span 4; margin: 0; align-self: start; }
+  .film-card { position: relative; display: block; width: 100%; max-width: 380px; margin-left: auto; aspect-ratio: 9 / 16; padding: 0; border: 0; border-radius: 28px; overflow: hidden; background: var(--ink); color: #fff; cursor: pointer; text-align: left; box-shadow: 0 40px 80px -48px rgba(14, 13, 17, 0.7); transition: transform 700ms var(--ease-out), box-shadow 700ms var(--ease-out); }
+  .film-card:hover { transform: translateY(-4px); box-shadow: 0 56px 90px -50px rgba(14, 13, 17, 0.8); }
+  .film-card img, .film-card video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .film-card video { opacity: 0; transition: opacity 900ms var(--ease); }
+  .film-card video.on { opacity: 1; }
+  .film-card::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(180deg, rgba(14, 13, 17, 0), rgba(14, 13, 17, 0.72)); pointer-events: none; }
+  .film-tag { position: absolute; top: 16px; left: 16px; z-index: 2; font-size: 0.9375rem; font-weight: 600; letter-spacing: 0.02em; padding: 6px 12px; border-radius: 999px; background: rgba(14, 13, 17, 0.62); color: #fff; }
+  
+  .program-film { grid-column: 1 / -1; margin: 0 0 clamp(32px, 4.5vw, 64px); }
+  .pf-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 28px; overflow: hidden; background: var(--ink); isolation: isolate; box-shadow: 0 60px 110px -70px rgba(14, 13, 17, 0.85); }
+  .pf-frame img, .pf-frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transform: scale(1.06); transform-origin: 50% 35%; }
+  .pf-frame video { opacity: 0; transition: opacity 1200ms var(--ease); }
+  .pf-frame video.on { opacity: 1; }
+  .pf-vignette { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(115% 95% at 50% 38%, rgba(14, 13, 17, 0) 55%, rgba(14, 13, 17, 0.28) 80%, rgba(14, 13, 17, 0.55) 100%), linear-gradient(180deg, rgba(14, 13, 17, 0) 52%, rgba(14, 13, 17, 0.66) 100%); }
+  .pf-cap { position: absolute; z-index: 2; left: clamp(20px, 3.2vw, 44px); right: clamp(20px, 3.2vw, 44px); bottom: clamp(18px, 3vw, 40px); margin: 0; color: var(--on-ink); display: grid; gap: 10px; max-width: 34em; }
+  .pf-cap .kicker { margin: 0; color: var(--on-ink-2, rgba(245, 245, 247, 0.78)); }
+  .pf-cap .said { margin: 0; font-size: clamp(1.15rem, 2.1vw, 1.7rem); line-height: 1.28; text-wrap: balance; }
+  .pf-frame .film-tag { left: auto; right: 16px; }
+  @media (prefers-reduced-motion: no-preference) { .pf-frame video.on { animation: pf-drift 18s var(--ease-out) infinite alternate; } }
+  @keyframes pf-drift { from { transform: scale(1.06); } to { transform: scale(1.0); } }
+  @media (max-width: 720px) { .pf-frame { aspect-ratio: 4 / 5; border-radius: 22px; } .pf-frame img, .pf-frame video { object-position: 50% 25%; } }
+  .film-bar { position: absolute; left: 20px; right: 20px; bottom: 20px; z-index: 2; display: flex; align-items: center; gap: 14px; }
+  .film-bar .btn-chip { --chip: 56px; width: 56px; height: 56px; background: var(--cyan); color: var(--navy); transition: transform 520ms var(--ease-out), background-color 220ms var(--ease); }
+  .film-card:hover .film-bar .btn-chip { transform: scale(1.07); background: var(--cyan-hover); }
+  .film-bar .t b { display: block; font-size: 1.25rem; line-height: 1.2; }
+  .film-bar .t span { display: block; font-size: 1rem; color: #e1e2e7; }
+  .film-cap { max-width: 380px; margin: 14px 0 0 auto; font-size: var(--t-small); color: var(--text-3); }
+
+  
+  .months { grid-column: 1 / -1; margin: clamp(72px, 8vw, 120px) 0 0; padding-top: var(--s5); border-top: 2px solid var(--text); }
+  .months-ends { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 28px; }
+  .months-ends div { display: grid; gap: 12px; }
+  .months-ends .end { text-align: right; justify-items: end; }
+  .months-ends b { font-weight: 700; font-size: clamp(4.5rem, 2.4rem + 7.4vw, 10.5rem); line-height: 0.8; letter-spacing: -0.06em; font-variant-numeric: lining-nums; }
+  .months-ends .end b { color: var(--cyan-ink); }
+  .months-ends span { font-size: var(--t-small); color: var(--text-2); line-height: 1.35; }
+  .ticks { display: flex; justify-content: space-between; height: clamp(48px, 5.4vw, 80px); list-style: none; margin: 0; padding: 0; border-bottom: 2px solid var(--line); }
+  .ticks li { flex: 0 0 clamp(7px, 0.85vw, 12px); background: var(--text); border-radius: 2px 2px 0 0; transform-origin: 50% 100%; }
+  .ticks li:last-child { background: var(--cyan-ink); }
+  .js .months:not(.run) .ticks li { background: var(--line); transform: scaleY(0.4); }
+  .js .months .ticks li { transition: background-color 300ms var(--ease) calc(var(--i) * 85ms), transform 900ms var(--ease-out) calc(var(--i) * 85ms); }
+  .js .months .end { transition: opacity 700ms var(--ease) 1500ms, transform 1100ms var(--ease-out) 1500ms; }
+  .js .months:not(.run) .end { opacity: 0; transform: translateY(18px); }
+  .months-axis { display: flex; justify-content: space-between; margin-top: 12px; font-size: var(--t-small); color: var(--text-3); }
+  .months-quote { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); margin-top: var(--s6); align-items: end; }
+  .months-quote p { margin: 0; }
+  .months-quote .big { grid-column: 1 / span 8; font-size: clamp(2.25rem, 1.5rem + 2.4vw, 3.75rem); line-height: 1.04; font-weight: 480; }
+  .months-quote .small { grid-column: 9 / span 4; font-size: var(--t-small); color: var(--text-3); }
+  @media (max-width: 899px) {
+    .story-quote, .story-film, .months-quote .big, .months-quote .small { grid-column: 1 / -1; }
+    .story-film { margin-top: var(--s5); }
+    .film-card, .film-cap { margin-left: 0; max-width: 300px; }
+    .months-quote { row-gap: var(--s2); }
+  }
+
+  
+  .results-body { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap); align-items: start; }
+  .ledger-wrap { grid-column: 1 / -1; }
+  .ledger { list-style: none; margin: 0; padding: 0; }
+  .ledger-wrap > .ledger:first-child { border-top: 2px solid var(--text); }
+  .ledger li { border-bottom: 1px solid var(--line); }
+  .row { position: relative; display: grid; grid-template-columns: 52px minmax(0, 1fr) minmax(0, 13.5em) 44px; align-items: center; gap: 18px; min-height: 100px; padding: 16px 14px 16px 18px; text-decoration: none; transition: background-color 260ms var(--ease); }
+  .row::before { content: ""; position: absolute; left: 0; top: 16px; bottom: 16px; width: 3px; border-radius: 2px; background: var(--text); transform: scaleY(0); transition: transform 520ms var(--ease-out); }
+  .row:hover, .row.is-on { background: #fff; }
+  .row.is-on::before { transform: scaleY(1); }
+  .row .face { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; transition: transform 700ms var(--ease-out); }
+  .row:hover .face { transform: scale(1.07); }
+  .who strong { display: block; font-weight: 700; font-size: 1.25rem; line-height: 1.25; letter-spacing: -0.01em; }
+  .who span { display: block; font-size: var(--t-small); color: var(--text-2); line-height: 1.4; margin-top: 3px; }
+  .res { text-align: right; }
+  .fig { display: block; font-weight: 700; font-size: clamp(2rem, 1.6rem + 1vw, 2.625rem); line-height: 1; letter-spacing: -0.045em; font-variant-numeric: tabular-nums lining-nums; }
+  .when { display: block; margin: 6px 0 0 auto; font-size: var(--t-small); line-height: 1.35; color: var(--text-2); }
+  .watch { justify-self: end; display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: var(--t-small); color: var(--navy); white-space: nowrap; }
+  .watch .dur { display: none; }
+  .watch i { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--navy); font-style: normal; transition: background-color 220ms var(--ease), color 220ms var(--ease), transform 520ms var(--ease-out); }
+  .watch svg { width: 15px; height: 15px; margin-left: 2px; }
+  .row:hover .watch i, .row:focus-visible .watch i { background: var(--navy); color: var(--cyan); transform: scale(1.06); }
+  .more summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; padding: 0 16px 0 18px; border-bottom: 1px solid var(--line); font-weight: 700; font-size: 1.25rem; color: var(--navy); cursor: pointer; }
+  .more summary::-webkit-details-marker { display: none; }
+  .more summary svg { width: 24px; height: 24px; transition: transform 300ms var(--ease-out); }
+  .more[open] summary svg { transform: rotate(45deg); }
+  .more summary:hover { background: #fff; }
+  .js .more.auto > summary { display: none; }
+  .ledger-note { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: var(--s3); }
+  .ledger-note p { margin: 0; }
+  .monitor { display: none; }
+  @media (min-width: 1100px) and (hover: hover) {
+    .ledger-wrap { grid-column: 1 / span 7; }
+    .monitor { display: block; grid-column: 8 / span 5; position: sticky; top: calc(var(--head-h) + 32px); }
+    .screen { position: relative; aspect-ratio: 1 / 1; border-radius: 6px; overflow: hidden; background: var(--ink); box-shadow: 0 40px 80px -50px rgba(14, 13, 17, 0.75); }
+    .screen video, .screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); opacity: 0; transform: scale(1.03); transition: opacity 620ms var(--ease), transform 1200ms var(--ease-out); }
+    .screen .on { opacity: 1; transform: none; }
+    .screen-tag { position: absolute; left: 14px; top: 14px; z-index: 2; font-size: 0.9375rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: rgba(14, 13, 17, 0.62); color: #fff; }
+    .m-cap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 20px; padding: var(--s3) 0 0; border-bottom: 1px solid var(--line); padding-bottom: var(--s3); }
+    .m-cap .m-name { font-weight: 700; font-size: 1.25rem; }
+    .m-cap .m-fig { grid-row: span 2; align-self: center; font-weight: 700; font-size: 2.75rem; line-height: 1; letter-spacing: -0.045em; }
+    .m-cap .m-when { font-size: var(--t-small); color: var(--text-2); }
+    .m-hint { margin: var(--s2) 0 0; font-size: var(--t-small); color: var(--text-3); }
+  }
+  @media (max-width: 899px) {
+    .row { grid-template-columns: 52px minmax(0, 1fr) 44px; grid-template-areas: "face who watch" "face res res"; gap: 6px 16px; align-items: start; padding: 22px 0; }
+    .row::before { display: none; }
+    .row .face { grid-area: face; width: 52px; height: 52px; }
+    .who { grid-area: who; }
+    .res { grid-area: res; text-align: left; margin-top: 8px; }
+    .when { margin: 6px 0 0; max-width: none; }
+    .watch { grid-area: watch; }
+    .watch .dur { display: none; }
+    .more summary { padding: 0; }
+  }
+
+  .group { grid-column: 1 / -1; margin-top: clamp(80px, 8vw, 120px); }
+  .group h3 { margin-bottom: var(--s2); }
+  .group > p { color: var(--text-2); max-width: 36em; margin-bottom: var(--s5); }
+  .posts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); align-items: start; }
+  .posts > div { display: grid; gap: var(--s4); }
+  .posts figure { margin: 0; }
+  .posts img { width: 100%; border: 1px solid var(--line); background: #fff; border-radius: 4px; transition: transform 700ms var(--ease-out), box-shadow 700ms var(--ease-out); }
+  .posts figure:hover img { transform: translateY(-4px); box-shadow: 0 28px 48px -32px rgba(14, 13, 17, 0.45); }
+  .posts figcaption { font-size: var(--t-small); color: var(--text-3); margin-top: 12px; }
+  @media (max-width: 760px) { .posts { grid-template-columns: 1fr; } }
+
+  
+  .depth { overflow: hidden; }
+  .depth img { transform: translate3d(0, var(--py, 0px), 0) scale(1.09); will-change: transform; }
+
+  
+  .possible-photo { grid-column: 1 / span 5; margin: 0; position: sticky; top: calc(var(--head-h) + 32px); border-radius: 4px; }
+  .possible-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; }
+  .possible-copy { grid-column: 7 / span 6; }
+  .possible-copy h2 { font-size: var(--t-quote); line-height: 1.02; letter-spacing: -0.022em; font-weight: 480; margin-bottom: var(--s4); }
+  .possible-copy blockquote { margin: 0 0 var(--s5); font-size: clamp(1.375rem, 1.2rem + 0.5vw, 1.6875rem); line-height: 1.45; font-weight: 420; }
+  .lives-label { font-weight: 700; margin-bottom: 12px; }
+  .lives { list-style: none; margin: 0 0 var(--s5); padding: 0; border-top: 2px solid var(--text); }
+  .lives li { font-weight: 700; font-size: clamp(2rem, 1.45rem + 1.8vw, 3.25rem); line-height: 1.04; letter-spacing: -0.04em; padding: 14px 0 12px; border-bottom: 1px solid var(--line); }
+  .js .lives li { transition: opacity 600ms var(--ease) calc(var(--i) * 110ms), transform 1000ms var(--ease-out) calc(var(--i) * 110ms); }
+  .js .lives:not(.in) li { opacity: 0; transform: translateY(0.45em); }
+  .possible-copy .after { font-size: var(--t-lead); line-height: 1.5; color: var(--text-2); }
+  @media (max-width: 899px) { .possible-photo, .possible-copy { grid-column: 1 / -1; } .possible-photo { position: static; max-width: 520px; margin-bottom: var(--s5); } .possible-photo img { aspect-ratio: 1 / 1; object-position: 50% 12%; } }
+
+  
+  .programs-photo { grid-column: 1 / span 4; margin: 0; position: sticky; top: calc(var(--head-h) + 32px); }
+  .programs-photo .depth { border-radius: 4px; }
+  .programs-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 26% 50%; }
+  .programs-photo figcaption { font-size: var(--t-small); color: var(--text-3); margin-top: 14px; }
+  .program-list { grid-column: 6 / span 7; list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--text); }
+  .program { display: grid; grid-template-columns: 72px minmax(0, 1fr); padding: var(--s5) 0 var(--s6); border-bottom: 1px solid var(--line); }
+  .program .no { font-weight: 700; font-size: 1.5rem; letter-spacing: -0.02em; line-height: 1.3; color: var(--text); }
+  .program .length { font-weight: 700; font-size: 1rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-2); margin: 0 0 12px; }
+  .program h3 { margin-bottom: var(--s3); }
+  .program p { color: var(--text-2); max-width: 34em; }
+  .program ul { margin: 0 0 var(--s4); padding: 0; list-style: none; display: grid; gap: 12px; max-width: 34em; }
+  .program ul li { position: relative; padding-left: 28px; }
+  .program ul li::before { content: ""; position: absolute; left: 2px; top: 0.6em; width: 8px; height: 8px; background: var(--text); transform: rotate(45deg); }
+  .clause { margin: 0; padding: var(--s3) var(--s4); background: #fff; border: 1px solid var(--line); border-top: 2px solid var(--text); max-width: 36em; }
+  .clause b { display: block; font-weight: 700; font-size: 0.9375rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-2); margin-bottom: 10px; }
+  .clause span { display: block; font-weight: 600; font-size: 1.25rem; line-height: 1.45; letter-spacing: -0.01em; }
+  .programs-cta { grid-column: 6 / span 7; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s4); margin-top: var(--s5); }
+  .programs-cta p { margin: 0; font-size: var(--t-lead); line-height: 1.4; max-width: 18em; }
+  @media (max-width: 899px) { .programs-photo, .program-list, .programs-cta { grid-column: 1 / -1; } .programs-photo { position: static; max-width: 520px; margin-bottom: var(--s5); } .programs-photo img { aspect-ratio: 3 / 2; } .program { grid-template-columns: 1fr; } .program .no { margin-bottom: 8px; } }
+
+  
+  .advisory { background: var(--ink); color: var(--on-ink); }
+  .advisory .grid { align-items: center; }
+  .advisory-copy { grid-column: 1 / span 7; }
+  .advisory .kicker { color: var(--gold); }
+  .advisory h2 { margin-bottom: var(--s4); }
+  .advisory p { color: var(--on-ink-2); max-width: 34em; }
+  .situations { list-style: none; margin: var(--s4) 0 var(--s5); padding: 0; display: flex; flex-wrap: wrap; gap: 10px; max-width: 40em; }
+  .situations li { font-weight: 600; font-size: 1.0625rem; line-height: 1; padding: 12px 16px; border-radius: 999px; box-shadow: inset 0 0 0 1px rgba(200, 162, 80, 0.55); color: var(--on-ink); }
+  .terms { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 var(--s5); padding: 0; list-style: none; border-top: 1px solid var(--on-ink-line); border-bottom: 1px solid var(--on-ink-line); max-width: 40em; }
+  .terms li { padding: 18px 16px 18px 0; font-size: var(--t-small); line-height: 1.4; color: var(--on-ink-2); }
+  .terms li + li { padding-left: 16px; border-left: 1px solid var(--on-ink-line); }
+  .terms b { display: block; color: var(--on-ink); font-weight: 700; font-size: 1.125rem; }
+  .gem { grid-column: 9 / span 4; width: 100%; max-width: 380px; justify-self: center; color: var(--gold); }
+  .gem path { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .js .gem path { stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 2200ms var(--ease-out); }
+  .js .gem:not(.in) path { stroke-dashoffset: 1; }
+  .js .gem path:nth-child(2) { transition-delay: 350ms; }
+  .js .gem path:nth-child(3) { transition-delay: 650ms; }
+  @media (max-width: 899px) { .advisory-copy { grid-column: 1 / -1; } .gem { grid-column: 1 / -1; max-width: 200px; justify-self: start; order: -1; margin-bottom: var(--s4); } .terms { grid-template-columns: 1fr; } .terms li + li { padding-left: 0; border-left: 0; border-top: 1px solid var(--on-ink-line); } }
+
+  
+  .pod-head { grid-column: 1 / span 5; }
+  .pod-head .lead { margin: var(--s3) 0 var(--s4); }
+  .pod-banner { grid-column: 7 / span 6; margin: 0; align-self: center; border-radius: 4px; }
+  .pod-banner img { width: 100%; aspect-ratio: 1600 / 673; object-fit: cover; }
+  .listen { display: flex; flex-wrap: wrap; gap: 12px; }
+  .guests { grid-column: 1 / -1; margin: clamp(72px, 8vw, 112px) 0 0; padding: var(--s5) 0; border-top: 2px solid var(--text); border-bottom: 1px solid var(--line); }
+  .guest-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; }
+  .guest-list li { font-weight: 700; font-size: clamp(1.75rem, 1.3rem + 1.5vw, 2.75rem); line-height: 1.12; letter-spacing: -0.04em; }
+  .guest-list li:not(:last-child)::after { content: "/"; margin: 0 0.32em; font-weight: 400; color: var(--line); }
+  .guest-list small { font-weight: 600; font-size: 0.42em; letter-spacing: 0; color: var(--text-2); margin-left: 0.35em; vertical-align: 0.42em; }
+  .episodes { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; }
+  .episodes li { border-bottom: 1px solid var(--line); }
+  .ep { display: grid; grid-template-columns: 64px 288px minmax(0, 1fr) auto; gap: var(--s4); align-items: center; padding: var(--s3) 0; text-decoration: none; }
+  .ep .no { font-weight: 700; font-size: 1.5rem; letter-spacing: -0.02em; color: var(--text); }
+  .ep-thumb { position: relative; aspect-ratio: 16 / 9; border-radius: 4px; overflow: hidden; background: var(--ink); }
+  .ep-thumb img, .ep-thumb video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .ep-thumb img { transition: transform 900ms var(--ease-out); }
+  .ep-thumb video { opacity: 0; transition: opacity 500ms var(--ease); }
+  .ep:hover .ep-thumb img { transform: scale(1.04); }
+  .ep.live .ep-thumb video { opacity: 1; }
+  .ep h3 { font-weight: 650; font-size: 1.375rem; line-height: 1.3; letter-spacing: -0.015em; }
+  .ep h3 span { background: linear-gradient(currentColor, currentColor) no-repeat 0 100% / 0 1.5px; transition: background-size 600ms var(--ease-out); padding-bottom: 2px; }
+  .ep:hover h3 span, .ep:focus-visible h3 span { background-size: 100% 1.5px; }
+  .ep .meta { display: block; font-size: var(--t-small); color: var(--text-3); margin-top: 8px; }
+  .ep .go { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: var(--t-small); color: var(--navy); white-space: nowrap; }
+  .ep .go i { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--navy); transition: background-color 220ms var(--ease), color 220ms var(--ease); }
+  .ep .go svg { width: 15px; height: 15px; margin-left: 2px; }
+  .ep:hover .go i { background: var(--navy); color: var(--cyan); }
+  @media (max-width: 899px) {
+    .pod-head, .pod-banner { grid-column: 1 / -1; }
+    .pod-banner { margin-top: var(--s5); }
+    .ep { grid-template-columns: 136px minmax(0, 1fr); gap: 8px 18px; align-items: start; }
+    .ep .no, .ep .go { display: none; }
+    .ep-thumb { grid-row: span 2; }
+    .ep h3 { font-size: 1.1875rem; }
+  }
+
+  
+  .final { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--band); }
+  .final-photo { margin: 0; position: relative; min-height: 640px; }
+  .final-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
+  .final-copy { padding: var(--section) var(--gutter) var(--section) clamp(40px, 6vw, 112px); max-width: 720px; }
+  .final h2 { font-size: clamp(3.5rem, 2rem + 5vw, 7rem); line-height: 1; letter-spacing: -0.022em; font-weight: 480; margin-bottom: var(--s4); text-wrap: wrap; } 
+  .final-act { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s4); }
+  .final-act .proof { margin: 0; }
+  .final .lead { max-width: 26em; margin-bottom: var(--s5); }
+  .steps { list-style: none; margin: 0 0 var(--s5); padding: 0; border-top: 2px solid var(--text); max-width: 34em; counter-reset: step; }
+  .steps li { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); counter-increment: step; }
+  .steps li::before { content: counter(step); font-weight: 700; font-size: 1.5rem; letter-spacing: -0.02em; line-height: 1.2; }
+  .final .fine { margin-top: var(--s3); }
+  @media (max-width: 899px) { .final { grid-template-columns: 1fr; } .final-photo { min-height: 0; aspect-ratio: 1 / 1; } .final-copy { padding: var(--s7) var(--gutter); } .final .btn { width: 100%; } }
+
+  
+  
+  footer { background: var(--ink); color: var(--on-ink-2); padding: var(--s7) 0 var(--s5); font-size: var(--t-small); }
+  footer .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s5) var(--gap); align-items: start; }
+  footer .mark { color: var(--on-ink); }
+  footer p { margin: 14px 0 0; line-height: 1.6; }
+  footer p a { display: inline-block; padding: 11px 0; margin: -11px 0; }
+  .foot-line { color: var(--on-ink); font-size: 1.1875rem; line-height: 1.45; max-width: 22em; }
+  .foot-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4) var(--gap); }
+  .foot-links div { display: grid; align-content: start; }
+  .foot-h { margin: 0 0 6px; font-weight: 700; font-size: 0.9375rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-ink-2); }
+  footer nav a { display: inline-flex; align-items: center; justify-self: start; min-height: 44px; text-decoration: none; color: var(--on-ink); }
+  footer nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+  .foot-base { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 32px; padding-top: var(--s3); border-top: 1px solid var(--on-ink-line); }
+  .foot-base p { margin: 0; }
+  .foot-legal { display: flex; flex-wrap: wrap; gap: 0 24px; }
+  @media (max-width: 760px) { footer { padding: var(--s6) 0 120px; } footer .wrap { grid-template-columns: 1fr; } }
+
+  
+  .sticky { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 60; transform: translateY(140%); visibility: hidden; transition: transform 420ms var(--ease-out), visibility 0s linear 420ms; }
+  .sticky .btn { width: 100%; box-shadow: 0 14px 32px rgba(14, 13, 17, 0.3); }
+  .sticky.show { transform: none; visibility: visible; transition: transform 420ms var(--ease-out), visibility 0s; }
+  @media (min-width: 761px) { .sticky { display: none; } }
+
+  
+  .cinema { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 72px 20px 40px; visibility: hidden; }
+  .cinema[hidden], .cinema [hidden] { display: none !important; }
+  .cinema.open { visibility: visible; }
+  section[tabindex="-1"]:focus { outline: none; }
+  .cinema-back { position: absolute; inset: 0; background: rgba(14, 13, 17, 0.95); opacity: 0; transition: opacity 500ms var(--ease); }
+  .cinema.open .cinema-back { opacity: 1; }
+  .cinema-stage { position: relative; display: grid; gap: 18px; justify-items: center; }
+  .cinema-frame { position: relative; overflow: hidden; background: #000; border-radius: 10px; transform-origin: 0 0; }
+  .cinema-frame { --r: 16 / 9; aspect-ratio: var(--r); width: min(1120px, 92vw, calc((100svh - 220px) * (var(--r)))); }
+  .cinema-frame.v { --r: 9 / 16; }
+  @media (max-width: 760px) { .cinema { padding: 80px 16px 24px; } .cinema-frame { width: min(92vw, calc((100svh - 300px) * (var(--r)))); } .cinema-stage { gap: 14px; } }
+  .cinema-frame video, .cinema-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+  .cinema-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; width: 100%; color: var(--on-ink); opacity: 0; transform: translateY(8px); transition: opacity 500ms var(--ease) 250ms, transform 800ms var(--ease-out) 250ms; }
+  .cinema.open .cinema-bar { opacity: 1; transform: none; }
+  .cinema-title { margin: 0; font-weight: 700; font-size: 1.25rem; }
+  .cinema-title span { display: block; font-weight: 400; font-size: var(--t-small); color: var(--on-ink-2); }
+  .cinema .link-arrow { color: #fff; }
+  .cinema-close { position: absolute; top: 16px; right: 16px; z-index: 2; display: grid; place-items: center; width: 56px; height: 56px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.1); color: #fff; cursor: pointer; transition: background-color 200ms var(--ease), transform 500ms var(--ease-out); }
+  .cinema-close:hover { background: rgba(255, 255, 255, 0.18); transform: rotate(90deg); }
+  .cinema-close svg { width: 22px; height: 22px; }
+
+  
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-copy > * { animation: rise 1100ms var(--ease-out) both; }
+    .hero-copy > :nth-child(2) { animation-delay: 90ms; }
+    .hero-copy > :nth-child(3) { animation-delay: 240ms; }
+    .hero-copy > :nth-child(4) { animation-delay: 360ms; }
+    .hero-copy > :nth-child(5) { animation-delay: 480ms; }
+    .hero-media img { animation: settle 2600ms var(--ease-out) both; }
+    .js [data-reveal] { transition: opacity 900ms var(--ease), transform 1200ms var(--ease-out); transition-delay: calc(var(--d, 0) * 1ms); }
+    .js [data-reveal]:not(.in) { opacity: 0; transform: translateY(28px); }
+    .js .rv-rows > li { transition: opacity 700ms var(--ease), transform 1000ms var(--ease-out); transition-delay: calc(var(--i, 0) * 60ms); }
+    .js .rv-rows:not(.in) > li { opacity: 0; transform: translateY(16px); }
+    .js [data-reveal]:focus-within, .js .rv-rows > li:focus-within { opacity: 1; transform: none; transition-delay: 0s; }
+  }
+  @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+  @keyframes settle { from { transform: scale(1.06); } to { transform: scale(1); } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: 0s !important; transition-delay: 0s !important; animation: none !important; }
+    .js .months:not(.run) .ticks li { transform: none; }
+    .depth img { transform: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="preview" role="note">Private design preview prepared by Clivur for Jeanne Omlor, built from her own words and photos. This is not her official site.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="site-head dark">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Jeanne Omlor, back to top">
+      <svg viewBox="0 0 620 490" aria-hidden="true"><path d="M145 5H475L615 110 305 485 5 110Z M5 110H615 M305 5V485 M145 5 305 110 475 5"/></svg>
+      Jeanne Omlor
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#story">My story</a>
+      <a href="#results">Results</a>
+      <a href="#programs">Programs</a>
+      <a href="#podcast">Podcast</a>
+    </nav>
+    <a rel="noopener noreferrer" class="btn btn-primary btn-sm" href="https://go.oncehub.com/jeanneomlor3"><span>Book a<span class="long"> free</span> call</span><span class="btn-chip" aria-hidden="true"><svg><use href="#i-arrow"/></svg><svg><use href="#i-arrow"/></svg></span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero dark" id="top" aria-labelledby="hero-h">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="kicker">Business coach for coaches, consultants and service providers</p>
+        <h1 id="hero-h">Get Diamond Clients reaching out to you first.</h1>
+        <p class="lead">I help coaches and consultants sign high&#8209;ticket clients with simple, authentic social media marketing. No ads, no complicated tech, no drama.</p>
+        <div class="hero-actions">
+          <a rel="noopener noreferrer" class="btn btn-primary" id="hero-book" href="https://go.oncehub.com/jeanneomlor3"><span>Book your free strategy session</span><span class="btn-chip" aria-hidden="true"><svg><use href="#i-arrow"/></svg><svg><use href="#i-arrow"/></svg></span></a>
+          <a class="btn btn-secondary" href="#story" data-cinema="story"><span>Watch my story, 2 min</span><span class="btn-chip is-play" aria-hidden="true"><svg><use href="#i-play"/></svg></span></a>
+        </div>
+        <p class="proof"><span class="faces" aria-hidden="true"><img src="img/face-katie-oliva.jpg" width="240" height="240" alt=""><img src="img/face-heather-hammerstedt.jpg" width="240" height="240" alt=""><img src="img/face-adrienne-rivera.jpg" width="240" height="240" alt=""><img src="img/face-jay-udeh.jpg" width="240" height="240" alt=""><img src="img/face-amy-anfinson.jpg" width="240" height="240" alt=""></span><span><b>350+</b> clients helped</span></p>
+      </div>
+      <figure class="hero-media">
+        <picture>
+          <source media="(max-width: 899px)" srcset="img/hero-armchair-m.jpg" width="1000" height="1250">
+          <img src="img/hero-armchair-2400.jpg" srcset="img/hero-armchair-1400.jpg 1400w, img/hero-armchair-2400.jpg 2400w" sizes="75vw" width="2400" height="1600" alt="Jeanne Omlor in a royal blue dress, seated in a green velvet armchair against a black wall, looking at the camera" fetchpriority="high">
+        </picture>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Jeanne in numbers">
+    <ul class="wrap stat-row">
+      <li><b>350+</b><span>clients helped</span></li>
+      <li><b>$1M</b><span>in 17 months, starting at age 54</span></li>
+      <li><b>251</b><span>episodes of Business. Wealth. Impact.</span></li>
+      <li><b>330K</b><span>subscribers on Jeanne Omlor TV</span></li>
+    </ul>
+  </section>
+
+  <section class="section story" id="story" aria-labelledby="story-h">
+    <div class="wrap grid">
+      <figure class="story-quote" data-reveal>
+        <p class="kicker">My story</p>
+        <h2 id="story-h" class="said hang">“When I was 54 years old I thought my life was completely over.”</h2>
+        <blockquote>
+          <p class="q said hang">“I was washed up. I was in deep debt. I'm a single mom of two.”</p>
+          <p class="q said hang">“So I asked myself, if not now, when?”</p>
+        </blockquote>
+        <figcaption>In my own words, from my video “I thought my life was over at 54 years old!”</figcaption>
+      </figure>
+      <figure class="story-film" data-reveal style="--d:160">
+        <button class="film-card" type="button" data-cinema="story" aria-label="Play Jeanne's two-minute story video, with sound">
+          <img src="img/story-poster.jpg" width="720" height="1280" alt="" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="media/story-loop.mp4" aria-hidden="true"></video>
+          <span class="film-tag" aria-hidden="true">Preview, no sound</span>
+          <span class="film-bar"><span class="btn-chip is-play" aria-hidden="true"><svg><use href="#i-play"/></svg></span><span class="t"><b>Watch my story</b><span>2 minutes, with sound</span></span></span>
+        </button>
+        <figcaption class="film-cap">Two minutes, in my own words.</figcaption>
+      </figure>
+
+      <figure class="months" id="months" aria-labelledby="months-cap">
+        <div class="months-ends" aria-hidden="true">
+          <div><b class="num">54</b><span>years old, in deep debt</span></div>
+          <div class="end"><b class="num">$1M</b><span>17 months later</span></div>
+        </div>
+        <ol class="ticks" aria-hidden="true">
+          <li style="--i:0"></li><li style="--i:1"></li><li style="--i:2"></li><li style="--i:3"></li><li style="--i:4"></li><li style="--i:5"></li><li style="--i:6"></li><li style="--i:7"></li><li style="--i:8"></li><li style="--i:9"></li><li style="--i:10"></li><li style="--i:11"></li><li style="--i:12"></li><li style="--i:13"></li><li style="--i:14"></li><li style="--i:15"></li><li style="--i:16"></li>
+        </ol>
+        <div class="months-axis" aria-hidden="true"><span>Month 1</span><span>Month 17</span></div>
+        <figcaption class="months-quote" id="months-cap">
+          <p class="big said hang">“I got myself to $1 million in 17 months.”</p>
+          <p class="small">One mark for each of the 17 months. From the same video.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section band results" id="results" aria-labelledby="results-h">
+    <div class="wrap grid">
+      <div class="head" data-reveal>
+        <p class="kicker">Client results</p>
+        <h2 id="results-h">Hear it from them.</h2>
+        <p class="lead">Every row is a client, on video, in their own words. Press play on any one of them.</p>
+      </div>
+      <figure class="program-film" data-reveal>
+        <div class="pf-frame">
+          <img src="img/program-film.jpg" width="1280" height="720" alt="" loading="lazy">
+          <video muted loop playsinline preload="none" data-src="media/program-film.mp4" aria-hidden="true"></video>
+          <span class="pf-vignette" aria-hidden="true"></span>
+          <span class="film-tag" aria-hidden="true">Preview, no sound</span>
+          <figcaption class="pf-cap">
+            <span class="kicker">Watch this first</span>
+            <span class="said">“I thought I would put together a page so that you could really see what goes on in my program.”</span>
+          </figcaption>
+        </div>
+      </figure>
+      <div class="results-body">
+        <div class="ledger-wrap">
+          <ol class="ledger rv-rows" aria-label="Client interviews">
+            <li style="--i:0"><a rel="noopener noreferrer" class="row" href="https://vimeo.com/1123983906" data-vimeo="1123983906" data-ratio="640/360" data-loop="media/loop-katie-oliva.mp4" data-still="media/loop-katie-oliva.jpg" data-shape="h" data-pos="20% 50%"><img class="face" src="img/face-katie-oliva.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Katie Oliva</strong><span>Leadership coach</span></span><span class="res"><b class="fig">$396K</b><span class="when">in 4.5 months of working with us</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">7:02</span></span><span class="sr">, watch the 7:02 interview</span></a></li>
+            <li style="--i:1"><a rel="noopener noreferrer" class="row" href="https://vimeo.com/507706002" data-vimeo="507706002" data-ratio="320/568" data-loop="media/loop-heather-hammerstedt.mp4" data-still="media/loop-heather-hammerstedt.jpg" data-shape="v" data-pos="50% 23%"><img class="face" src="img/face-heather-hammerstedt.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Dr. Heather Hammerstedt</strong><span>Then $30K, then $50K months on the way</span></span><span class="res"><b class="fig">$100K</b><span class="when">months now, up from $2K a month when she started</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">2:42</span></span><span class="sr">, watch the 2:42 interview</span></a></li>
+            <li style="--i:2"><a rel="noopener noreferrer" class="row" href="https://vimeo.com/564942175" data-vimeo="564942175" data-ratio="360/640" data-loop="media/loop-adrienne-rivera.mp4" data-still="media/loop-adrienne-rivera.jpg" data-shape="v" data-pos="50% 34%"><img class="face" src="img/face-adrienne-rivera.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Adrienne Rivera</strong><span>Helps coaches and healers through online events</span></span><span class="res"><b class="fig">$88K</b><span class="when">in three weeks, after $56K in a week and a half</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">6:23</span></span><span class="sr">, watch the 6:23 interview</span></a></li>
+            <li style="--i:3"><a rel="noopener noreferrer" class="row" href="https://vimeo.com/776359829" data-vimeo="776359829" data-ratio="16/9" data-still="media/still-jay-udeh.jpg" data-shape="h" data-pos="50% 45%"><img class="face" src="img/face-jay-udeh.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Jay Nonyerem Udeh</strong><span>Gets coaches clients with Facebook Groups and Zoom</span></span><span class="res"><b class="fig">$47K</b><span class="when">in 2 months of working with us</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">12:21</span></span><span class="sr">, watch the 12:21 interview</span></a></li>
+            <li style="--i:4"><a rel="noopener noreferrer" class="row" href="https://vimeo.com/797092719" data-vimeo="797092719" data-ratio="640/360" data-loop="media/loop-amy-anfinson.mp4" data-still="media/loop-amy-anfinson.jpg" data-shape="h" data-pos="43% 50%"><img class="face" src="img/face-amy-anfinson.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Amy Anfinson</strong><span>The highest month ever in her business</span></span><span class="res"><b class="fig">$43K</b><span class="when">cash in 4 weeks of working with us</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">13:16</span></span><span class="sr">, watch the 13:16 interview</span></a></li>
+            <li style="--i:5"><a rel="noopener noreferrer" class="row" href="https://vimeo.com/508121999" data-vimeo="508121999" data-ratio="16/9" data-still="media/still-dianah-lake.jpg" data-shape="h" data-pos="38% 50%"><img class="face" src="img/face-dianah-lake.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Dr. Dianah Lake</strong><span>Health and fitness, known as Fit Boss Doc</span></span><span class="res"><b class="fig">$25K</b><span class="when">in 6 weeks</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">3:20</span></span><span class="sr">, watch the 3:20 interview</span></a></li>
+            <li style="--i:6"><a rel="noopener noreferrer" class="row" href="https://vimeo.com/439554487" data-vimeo="439554487" data-ratio="1280/720" data-loop="media/loop-joey-mazars.mp4" data-still="media/loop-joey-mazars.jpg" data-shape="h" data-pos="50% 50%"><img class="face" src="img/face-joey-mazars.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Joey Mazars</strong><span>Course Cycle, a service-based business</span></span><span class="res"><b class="fig">$14K</b><span class="when">in revenue within a couple of weeks</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">2:21</span></span><span class="sr">, watch the 2:21 interview</span></a></li>
+            <li style="--i:7"><a rel="noopener noreferrer" class="row" href="https://vimeo.com/519721860" data-vimeo="519721860" data-ratio="640/368" data-loop="media/loop-alison-reeves.mp4" data-still="media/loop-alison-reeves.jpg" data-shape="h" data-pos="50% 50%"><img class="face" src="img/face-alison-reeves.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Alison Reeves</strong><span>Business Success Accelerator</span></span><span class="res"><b class="fig">$11K</b><span class="when">after only one month, before it closed out</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">1:40</span></span><span class="sr">, watch the 1:40 interview</span></a></li>
+          </ol>
+          <details class="more" id="more">
+            <summary><span>6 more client interviews</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></summary>
+            <ol class="ledger" start="9" aria-label="More client interviews">
+              <li><a rel="noopener noreferrer" class="row" href="https://vimeo.com/752127971" data-vimeo="752127971" data-ratio="640/360" data-loop="media/loop-cassie-shea.mp4" data-still="media/loop-cassie-shea.jpg" data-shape="h" data-pos="45% 50%"><img class="face" src="img/face-cassie-shea.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Cassie Shea</strong><span>Energy and execution coach for high performers</span></span><span class="res"><b class="fig">$11K+</b><span class="when">in one week of working with us</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">11:49</span></span><span class="sr">, watch the 11:49 interview</span></a></li>
+              <li><a rel="noopener noreferrer" class="row" href="https://vimeo.com/825981509" data-vimeo="825981509" data-ratio="16/9" data-still="media/still-ramona-beyer.jpg" data-shape="h" data-pos="56% 50%"><img class="face" src="img/face-ramona-beyer.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Ramona Beyer</strong><span>Emotional intelligence, mindset and leadership coach</span></span><span class="res"><b class="fig">$10K</b><span class="when">in a few weeks in the program</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">9:20</span></span><span class="sr">, watch the 9:20 interview</span></a></li>
+              <li><a rel="noopener noreferrer" class="row" href="https://vimeo.com/770257356" data-vimeo="770257356" data-ratio="16/9" data-still="media/still-tosin-odunsi.jpg" data-shape="h" data-pos="50% 45%"><img class="face" src="img/face-tosin-odunsi.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Tosin Odunsi</strong></span><span class="res"><b class="fig">$9K</b><span class="when">in one week, and a completely transformed life</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">13:06</span></span><span class="sr">, watch the 13:06 interview</span></a></li>
+              <li><a rel="noopener noreferrer" class="row" href="https://vimeo.com/914447474" data-vimeo="914447474" data-ratio="640/360" data-loop="media/loop-hersh-rephun.mp4" data-still="media/loop-hersh-rephun.jpg" data-shape="h" data-pos="23% 50%"><img class="face" src="img/face-hersh-rephun.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Hersh Rephun</strong><span>Broke through old money and confidence patterns</span></span><span class="res"><b class="fig">$4K</b><span class="when">full-pay clients</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">7:00</span></span><span class="sr">, watch the 7:00 interview</span></a></li>
+              <li><a rel="noopener noreferrer" class="row" href="https://vimeo.com/508153003" data-vimeo="508153003" data-ratio="954/540" data-loop="media/loop-lance-mikell.mp4" data-still="media/loop-lance-mikell.jpg" data-shape="h" data-pos="43% 50%"><img class="face" src="img/face-lance-mikell.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Lance Mikell</strong><span>Refocus on Happiness, now five-figure days</span></span><span class="res"><b class="fig">3x</b><span class="when">his engagement on social media</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">1:31</span></span><span class="sr">, watch the 1:31 interview</span></a></li>
+              <li><a rel="noopener noreferrer" class="row" href="https://vimeo.com/507706666" data-vimeo="507706666" data-ratio="400/230" data-loop="media/loop-anastasia.mp4" data-still="media/loop-anastasia.jpg" data-shape="h" data-pos="38% 50%"><img class="face" src="img/face-anastasia.jpg" width="240" height="240" alt="" loading="lazy"><span class="who"><strong>Anastasia</strong><span>Helps women transform their lives</span></span><span class="res"><b class="fig">2x</b><span class="when">her income and her client list</span></span><span class="watch"><i><svg><use href="#i-play"/></svg></i><span class="dur">3:20</span></span><span class="sr">, watch the 3:20 interview</span></a></li>
+            </ol>
+          </details>
+          <div class="ledger-note">
+            <p class="fine" style="max-width:44em">The testimonials and examples used are exceptional results, don’t necessarily apply to the average person and are not intended to represent or guarantee that anyone will achieve the same or similar results.</p>
+            <p class="fine">Full interviews play from Vimeo.</p>
+          </div>
+        </div>
+        <aside class="monitor" aria-hidden="true">
+          <div class="screen">
+            <span class="screen-tag">Preview, no sound</span>
+            <video class="sa" muted loop playsinline preload="none"></video>
+            <video class="sb" muted loop playsinline preload="none"></video>
+            <img class="si" alt="">
+          </div>
+          <div class="m-cap"><span class="m-name">Katie Oliva</span><b class="m-fig">$396K</b><span class="m-when">in 4.5 months of working with us</span></div>
+          <p class="m-hint">Point at a name to see them. Click the row to watch the full interview<span class="m-dur">, 7:02</span>.</p>
+        </aside>
+      </div>
+
+      <div class="group">
+        <h3 data-reveal>Posted in the client group.</h3>
+        <p data-reveal>Wins my clients share with each other, as they wrote them.</p>
+        <div class="posts">
+          <div>
+            <figure data-reveal><img src="img/proof-shirin.jpg" width="1000" height="945" alt="Shirin's post: So I closed a 15k client today. She had joined the program three days earlier." loading="lazy"><figcaption>Shirin</figcaption></figure>
+            <figure data-reveal><img src="img/proof-tosin.jpg" width="900" height="279" alt="Tosin Odunsi's post: I made 2 sales at $3K each." loading="lazy"><figcaption>Tosin Odunsi</figcaption></figure>
+          </div>
+          <div>
+            <figure data-reveal style="--d:120"><img src="img/proof-cassie.jpg" width="900" height="779" alt="Cassie Shea's post: Very juicy week, $10,100 in sales, now I am paying off my final student loan." loading="lazy"><figcaption>Cassie Shea</figcaption></figure>
+            <figure data-reveal style="--d:120"><img src="img/proof-selina.jpg" width="900" height="514" alt="Selina's post: I just closed my first ever $3K client." loading="lazy"><figcaption>Selina</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section possible" aria-labelledby="possible-h">
+    <div class="wrap grid">
+      <figure class="possible-photo depth" data-reveal>
+        <img src="img/portrait-laugh.jpg" width="1000" height="1500" alt="Jeanne Omlor laughing, looking up, in a cream blazer" loading="lazy">
+      </figure>
+      <div class="possible-copy">
+        <p class="kicker" data-reveal>Before all of this</p>
+        <h2 id="possible-h" class="said hang" data-reveal>“Anything is possible.”</h2>
+        <blockquote class="said hang" data-reveal>“The first important thought I remember having was that ‘Anything Is Possible’. My parents moving me and my nine siblings from California to Australia might have had something to do with this.”</blockquote>
+        <p class="lives-label">The careers I had before this one:</p>
+        <ol class="lives" id="lives">
+          <li style="--i:0">Fashion designer</li>
+          <li style="--i:1">Actress</li>
+          <li style="--i:2">Filmmaker</li>
+          <li style="--i:3">Wall Street executive recruiter</li>
+          <li style="--i:4">Translator</li>
+          <li style="--i:5">Food stylist</li>
+        </ol>
+        <p class="after" data-reveal>I lived in Paris for six years. And finally, I found a way to embody all of my training, abilities and experience to serve Business Visionaries, by helping them realize their Ultimate Potential. That’s my Genius Zone.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band programs" id="programs" aria-labelledby="programs-h">
+    <div class="wrap grid">
+      <div class="head head-split" data-reveal>
+        <div>
+          <p class="kicker">Ways to work with me</p>
+          <h2 id="programs-h">Two programs. The result is in the contract.</h2>
+        </div>
+        <p class="lead">Twelve weeks to fill your offer with high-ticket clients, or a full year with the bigger plays on top.</p>
+      </div>
+      <figure class="programs-photo" data-reveal>
+        <div class="depth"><img src="img/event-room.jpg" width="957" height="679" alt="Jeanne Omlor in a royal blue dress, teaching a room of seated people" loading="lazy"></div>
+        <figcaption>Teaching in person. All coaching sessions are online, open to clients anywhere in the world.</figcaption>
+      </figure>
+      <ol class="program-list">
+        <li class="program" data-reveal>
+          <span class="no">01</span>
+          <div>
+            <p class="length">12 weeks</p>
+            <h3>Business Success Accelerator</h3>
+            <p>Group calls and unlimited one-to-one coaching with me and my Head Coach, in one program. We start with a one-hour Personal Pathway Session, where we build your offer from scratch or make the one you have great.</p>
+            <ul>
+              <li>Weekly group calls on mindset, heart-based sales, content and copy, and planning</li>
+              <li>A weekly masterclass with me, to fill your offer with high-ticket clients</li>
+              <li>Questions answered on Messenger, any time</li>
+              <li>Lifetime access to every training, and every call recorded</li>
+            </ul>
+            <p class="clause"><b>In the contract</b><span>At least one high-ticket client by the end of the 12 weeks, or we keep coaching you at no extra cost until it happens.</span></p>
+          </div>
+        </li>
+        <li class="program" data-reveal>
+          <span class="no">02</span>
+          <div>
+            <p class="length">One year</p>
+            <h3>Titanium Partners</h3>
+            <p>Four rounds of the Accelerator, plus a year of unlimited one-to-one coaching with me and my Head Coach on whatever you need. Organic social media, and the bigger plays on top of it:</p>
+            <ul>
+              <li>Launching and monetizing your podcast, and winning clients as a guest on other shows</li>
+              <li>Growing your YouTube channel to the Silver Play Button</li>
+              <li>Booking speaking engagements, and selling from the stage</li>
+              <li>Hiring and leading your team, with KPIs you track</li>
+            </ul>
+            <p class="clause"><b>In the contract</b><span>You make at least $35K in the year, or we keep coaching you at no extra cost until you do.</span></p>
+          </div>
+        </li>
+      </ol>
+      <div class="programs-cta" data-reveal>
+        <p>Not sure which one fits? That is what the free strategy session is for.</p>
+        <a rel="noopener noreferrer" class="btn btn-primary" href="https://go.oncehub.com/jeanneomlor3"><span>Book your free strategy session</span><span class="btn-chip" aria-hidden="true"><svg><use href="#i-arrow"/></svg><svg><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section advisory dark" id="advisory" aria-labelledby="advisory-h">
+    <div class="wrap grid">
+      <div class="advisory-copy">
+        <p class="kicker" data-reveal>Private Label Advisory · by invitation</p>
+        <h2 id="advisory-h" data-reveal>For the ceiling money and success can’t fix.</h2>
+        <p data-reveal>CEOs, founders, exiting founders and Ultra High Net Worth Individuals call me when they’ve hit the ceiling money and success can’t fix: purpose, legacy, fulfillment and greater happiness.</p>
+        <ul class="situations" aria-label="Situations I help with" data-reveal>
+          <li>Crisis management</li><li>Business and personal life</li><li>Leadership</li><li>Legacy</li><li>Impact</li><li>Exit strategies and next chapter</li>
+        </ul>
+        <ul class="terms" data-reveal>
+          <li><b>One year</b>for people who want to transform their reality</li>
+          <li><b>An NDA with every client</b>absolute discretion and privacy</li>
+          <li><b>Word of mouth only</b>I work with a select few</li>
+        </ul>
+        <div data-reveal><a rel="noopener noreferrer" class="btn btn-secondary btn-gold" href="https://go.oncehub.com/jeanneomlor3"><span>Request a private conversation</span><span class="btn-chip" aria-hidden="true"><svg><use href="#i-arrow"/></svg><svg><use href="#i-arrow"/></svg></span></a></div>
+      </div>
+      <svg class="gem" id="gem" viewBox="0 0 620 490" role="img" aria-label="Jeanne Omlor's diamond mark">
+        <path pathLength="1" d="M145 5H475L615 110 305 485 5 110Z"/>
+        <path pathLength="1" d="M5 110H615"/>
+        <path pathLength="1" d="M145 5 305 110 475 5M305 5V485"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="section podcast" id="podcast" aria-labelledby="podcast-h">
+    <div class="wrap grid">
+      <div class="pod-head" data-reveal>
+        <p class="kicker">The podcast</p>
+        <h2 id="podcast-h">Business. Wealth. Impact.</h2>
+        <p class="lead">251 episodes so far: conversations with founders, authors and leaders about building a business, growing wealth and making an impact.</p>
+        <div class="listen">
+          <a rel="noopener noreferrer" class="btn btn-secondary btn-sm no-chip" href="https://www.youtube.com/channel/UClDLi552c1Irhys5PU7bWJQ">YouTube</a>
+          <a rel="noopener noreferrer" class="btn btn-secondary btn-sm no-chip" href="https://podcasts.apple.com/us/podcast/business-wealth-impact/id1723749967">Apple Podcasts</a>
+          <a rel="noopener noreferrer" class="btn btn-secondary btn-sm no-chip" href="https://open.spotify.com/show/3NshW8bw7PtxbOX59wzMVt">Spotify</a>
+        </div>
+      </div>
+      <figure class="pod-banner depth" data-reveal style="--d:140">
+        <img src="img/podcast-banner.jpg" width="1600" height="673" alt="Business. Wealth. Impact. with Jeanne Omlor, the show's banner" loading="lazy">
+      </figure>
+
+      <div class="guests" data-reveal>
+        <p class="kicker">Guests on the show include</p>
+        <ul class="guest-list">
+          <li>Ken Honda</li><li>Sharon Lechter</li><li>David Meltzer</li><li>Ellen Langer</li><li>Kate Northrup</li><li>Julia Boorstin <small>CNBC</small></li><li>Greg Reid</li><li>Eric Malka</li><li>Stacy Spikes</li><li>Barry Loudermilk <small>US Congressman</small></li>
+        </ul>
+      </div>
+
+      <ol class="episodes rv-rows" aria-label="Episodes to start with">
+        <li style="--i:0"><a rel="noopener noreferrer" class="ep" href="https://www.youtube.com/watch?v=qmc1mSVd7Tw" data-youtube="qmc1mSVd7Tw" data-loop="media/ep-ken-honda.mp4"><span class="no">01</span><span class="ep-thumb"><img src="img/ep-qmc1mSVd7Tw.jpg" width="1280" height="720" alt="" loading="lazy"><video muted loop playsinline preload="none" aria-hidden="true"></video></span><div class="ep-text"><h3><span>Happy Money: change your life by transforming your money story, with Ken Honda</span></h3><span class="meta">BWI #98</span></div><span class="go"><i><svg><use href="#i-play"/></svg></i>Watch</span></a></li>
+        <li style="--i:1"><a rel="noopener noreferrer" class="ep" href="https://www.youtube.com/watch?v=UxtBy44RkqA" data-youtube="UxtBy44RkqA" data-loop="media/ep-cory-procter.mp4"><span class="no">02</span><span class="ep-thumb"><img src="img/ep-UxtBy44RkqA.jpg" width="1280" height="720" alt="" loading="lazy"><video muted loop playsinline preload="none" aria-hidden="true"></video></span><div class="ep-text"><h3><span>Stop losing everything you own: how to protect your home and wealth, with Cory Procter</span></h3><span class="meta">BWI #163</span></div><span class="go"><i><svg><use href="#i-play"/></svg></i>Watch</span></a></li>
+        <li style="--i:2"><a rel="noopener noreferrer" class="ep" href="https://www.youtube.com/watch?v=sMk7tsqxVlc" data-youtube="sMk7tsqxVlc" data-loop="media/ep-eric-malka.mp4"><span class="no">03</span><span class="ep-thumb"><img src="img/ep-sMk7tsqxVlc.jpg" width="1280" height="720" alt="" loading="lazy"><video muted loop playsinline preload="none" aria-hidden="true"></video></span><div class="ep-text"><h3><span>From $100 to a multimillion-dollar exit, with Eric Malka</span></h3><span class="meta">BWI #162</span></div><span class="go"><i><svg><use href="#i-play"/></svg></i>Watch</span></a></li>
+        <li style="--i:3"><a rel="noopener noreferrer" class="ep" href="https://www.youtube.com/watch?v=2nApVRvQbfs" data-youtube="2nApVRvQbfs" data-loop="media/ep-christine-handy.mp4"><span class="no">04</span><span class="ep-thumb"><img src="img/ep-2nApVRvQbfs.jpg" width="1280" height="720" alt="" loading="lazy"><video muted loop playsinline preload="none" aria-hidden="true"></video></span><div class="ep-text"><h3><span>A modeling career after cancer, with Christine Handy</span></h3><span class="meta">BWI #130</span></div><span class="go"><i><svg><use href="#i-play"/></svg></i>Watch</span></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="final" id="book" aria-labelledby="final-h">
+    <figure class="final-photo depth">
+      <img src="img/portrait-direct.jpg" width="1000" height="1250" alt="Jeanne Omlor in a cream blazer, smiling at the camera" loading="lazy">
+    </figure>
+    <div class="final-copy" data-reveal>
+      <p class="kicker">Your next step</p>
+      <h2 id="final-h" class="said hang">“If not now, when?”</h2>
+      <p class="lead">Book a free 60-minute strategy session. We look at where your business is right now and the clearest path to your next Diamond Client.</p>
+      <ol class="steps">
+        <li>Pick a time that suits you.</li>
+        <li>Tell us where your business is right now.</li>
+        <li>Leave with a clear path to your next step.</li>
+      </ol>
+      <div class="final-act">
+        <a rel="noopener noreferrer" class="btn btn-primary btn-lg" id="final-book" href="https://go.oncehub.com/jeanneomlor3"><span>Book your free strategy session</span><span class="btn-chip" aria-hidden="true"><svg><use href="#i-arrow"/></svg><svg><use href="#i-arrow"/></svg></span></a>
+        <p class="proof"><span class="faces" aria-hidden="true"><img src="img/face-cassie-shea.jpg" width="240" height="240" alt="" loading="lazy"><img src="img/face-ramona-beyer.jpg" width="240" height="240" alt="" loading="lazy"><img src="img/face-tosin-odunsi.jpg" width="240" height="240" alt="" loading="lazy"><img src="img/face-dianah-lake.jpg" width="240" height="240" alt="" loading="lazy"><img src="img/face-joey-mazars.jpg" width="240" height="240" alt="" loading="lazy"></span><span><b>350+</b> clients helped</span></p>
+      </div>
+      <p class="fine">All sessions are online, so you can join from anywhere in the world.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div>
+      <a class="mark" href="#top" aria-label="Jeanne Omlor, back to top">
+        <svg viewBox="0 0 620 490" aria-hidden="true"><path d="M145 5H475L615 110 305 485 5 110Z M5 110H615 M305 5V485 M145 5 305 110 475 5"/></svg>
+        Jeanne Omlor
+      </a>
+      <p class="foot-line">Certified Business Strategist and Coach. Host of Business. Wealth. Impact.</p>
+      
+    </div>
+    <nav class="foot-links" aria-label="Footer">
+      <div><p class="foot-h">Listen</p><a rel="noopener noreferrer" href="https://www.youtube.com/channel/UClDLi552c1Irhys5PU7bWJQ">YouTube</a><a rel="noopener noreferrer" href="https://podcasts.apple.com/us/podcast/business-wealth-impact/id1723749967">Apple Podcasts</a><a rel="noopener noreferrer" href="https://open.spotify.com/show/3NshW8bw7PtxbOX59wzMVt">Spotify</a></div>
+      <div><p class="foot-h">Follow</p><a rel="noopener noreferrer" href="https://www.linkedin.com/in/jeanneomlor/">LinkedIn</a><a rel="noopener noreferrer" href="https://www.instagram.com/jeanneomlor/">Instagram</a><a rel="noopener noreferrer" href="https://www.facebook.com/jeanne.omlor">Facebook</a></div>
+    </nav>
+    <div class="foot-base">
+      <p>&copy; 2026 Jeanne Omlor International LLC</p>
+      
+    </div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true"><a rel="noopener noreferrer" class="btn btn-primary no-chip" href="https://go.oncehub.com/jeanneomlor3" tabindex="-1">Book your free strategy session</a></div>
+
+<div class="cinema dark" id="cinema" role="dialog" aria-modal="true" aria-labelledby="cinema-title" hidden data-lenis-prevent>
+  <div class="cinema-back" data-close></div>
+  <button class="cinema-close" type="button" data-close aria-label="Close the video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  <div class="cinema-stage">
+    <div class="cinema-frame h" id="cinema-frame"></div>
+    <div class="cinema-bar">
+      <p class="cinema-title" id="cinema-title"></p>
+      <a class="link-arrow" id="cinema-out" href="#" target="_blank" rel="noopener"><span>Open on Vimeo</span><svg><use href="#i-out"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<script src="js/lenis-1.3.27.min.js"></script>
+<script src="js/page.js"></script>
+</body>
+</html>
